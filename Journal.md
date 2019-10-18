@@ -45,6 +45,9 @@ Voor het concept heb ik uitgezocht wat ik nodig heb aan data. En hoe ik deze dat
 
 ### Donderdag
 Vanwege een treindefect was ik pas laat op de locatie.
+Tijdens de overige uren heb ik een standaard Ember applicatie gemaakt.
+Deze applicatie heb ik running gekregen op Heroku.
+Morgen ga ik Queries oppakken en hopelijk in mijn applicatie verwerken.
 
 ### Vrijdag
-
+SparQL queries!
