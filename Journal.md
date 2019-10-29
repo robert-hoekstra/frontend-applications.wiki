@@ -51,3 +51,19 @@ Morgen ga ik Queries oppakken en hopelijk in mijn applicatie verwerken.
 
 ### Vrijdag
 SparQL queries!
+
+# Tweede Week (28 oktober - 1 november)
+
+## Weekindeling
+* Maandag
+  - De hele dag bezig geweest met SparQL Query
+* Dinsdag 
+  - Gastcolleges
+  - Peerreview
+  - Start applicatie
+
+### Maandag
+Vandaag ben ik bezig geweest met het verder uitzoeken van mijn SparQL query. Ik ben niet helemaal tevreden over het resultaat. Ik zou graag meerdere objecten willen verzamelen aangezien ik nu grotendeels alleen maar brieven binnen krijg terwijl er veel meer is!
+
+Ik heb op Slack, in de werkruimte en op Google Docs gevraagd naar hoe ik dit kan oplossen. Maar niemand schijnt er echt een antwoord op te weten.
+
