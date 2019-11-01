@@ -17,7 +17,7 @@ SparQL is something that's still a bit magic to me. I don't like the fact that y
 ## Not New, still hard
 * JavaScript
 
-I noticed that I still lack JavaScript skills and that I want to focus on improving my JavaScript skills. That's why
+I noticed that I still lack JavaScript skills and that I want to focus on improving my JavaScript skills. That's why I am going to create a stand-alone project in which I want to develop my own concept and do something with users in the Netherlands!
 
 ## Not New
 * HTML
@@ -26,5 +26,8 @@ I noticed that I still lack JavaScript skills and that I want to focus on improv
 * Terminal
 * NPM
 * NodeJS
+
+A lot of this course was not new to me due to the fact that at the start of this year I followed a Tech course.
+I could focus on improving these skills and learn other great skills instead such as frameworking and writing queries!
 
 
