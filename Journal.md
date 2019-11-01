@@ -67,3 +67,21 @@ Vandaag ben ik bezig geweest met het verder uitzoeken van mijn SparQL query. Ik 
 
 Ik heb op Slack, in de werkruimte en op Google Docs gevraagd naar hoe ik dit kan oplossen. Maar niemand schijnt er echt een antwoord op te weten.
 
+### Dinsdag
+Vandaag hebben wij uitgebreid feedback gegeven op de projecten van teamgenoten. Ik heb feedback gegeven op het werk van CountNick en CountNick weer bij mij. De issues moet ik nog behandelen maar een ding komt prominent naar voren: readme en wiki mag wat uitgebreider!
+
+Voor de rest bezig geweest met de routing en templating goed op orde te krijgen van Ember met Handlebars.
+
+### Woensdag
+Vandaag voor het eerst de SparQL query in mijn applicatie ingeladen door middel van JSON string manipulatie. Eyob Westerink heeft mij geholpen met het inladen van de objecten en heeft mij geleerd hoe dat stukje code in zijn werking gaat.
+
+Ik kan mij nu gaan focussen om mijn concept uit te werken voor vrijdag.
+
+### Donderdag
+Vandaag ben ik verder gegaan met het uitbouwen van mijn concept en het verscherpen van mijn query. In mijn query kwamen nog enkele resultaten voor die niet in het concept thuishoren. Deze entries zijn nu gelukkig verwijderd.
+
+Wel zijn sommige entries nu driedubbel vanwege de afbeeldingen die er mogelijk achter schuilen. Hier heb ik een oplossing voor proberen te vinden de afgelopen weken maar dat schijnt toch wel een stuk ingewikkelder te zijn dan ik had verwacht.
+
+### Vrijdag
+De nieuwe applicatie is gemerged met deze repo en deployed op Heroku.
+Vandaag volgen de presentaties en de beoordeling van de code
